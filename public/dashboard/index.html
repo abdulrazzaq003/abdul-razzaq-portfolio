@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src &#x27;self&#x27;; script-src &#x27;self&#x27; &#x27;sha256-EsOG9BO7gHxo5tj4V9/fEBjpUw8LmsWcX2GnLbVjiTk=&#x27;; style-src &#x27;self&#x27; &#x27;unsafe-inline&#x27;; img-src &#x27;self&#x27; data: blob:; font-src &#x27;self&#x27; data:; connect-src &#x27;none&#x27;; media-src &#x27;self&#x27;; object-src &#x27;none&#x27;; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;; frame-src &#x27;self&#x27;; worker-src &#x27;none&#x27;">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="An interactive portfolio concept for a modern commerce analytics dashboard. Explore sample data, charts and reports.">
+<meta name="theme-color" content="#171b19">
+<title>Ledger — Commerce Analytics</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+<aside class="sidebar" aria-label="Workspace">
+  <a class="brand" href="#overview" aria-label="Ledger, overview"><span class="brandmark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M6 22V10l10-5 10 5v12l-10 5-10-5Z" stroke="currentColor" stroke-width="1.8"/><path d="m6 10 10 5 10-5m-10 5v12m-5-14 10 5" stroke="currentColor" stroke-width="1.8"/></svg></span>ledger<span class="branddot">.</span></a>
+  <div class="workspace"><div class="workspace-icon" aria-hidden="true">A</div><div><strong>Atlas Commerce</strong><small>Sample workspace</small></div><span aria-hidden="true" class="workspace-caret">⌄</span></div>
+  <p class="nav-label">WORKSPACE</p>
+  <nav class="nav" aria-label="Main navigation">
+    <a class="navlink active" href="#overview" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>Overview</a>
+    <a class="navlink" href="#revenue"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 19V5M3 19h18M6 15l5-5 4 3 5-7"/></svg>Revenue</a>
+    <a class="navlink" href="#orders"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18l-2 14H5L3 7ZM8 9V5a4 4 0 0 1 8 0v4"/></svg>Orders</a>
+    <a class="navlink" href="#channels"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 3a9 9 0 1 0 10 10h-10V3ZM14 3v7h7a9 9 0 0 0-7-7Z"/></svg>Channels</a>
+  </nav>
+  <div class="side-bottom"><div class="sample-panel"><span class="sample-chip">◇ DEMO MODE</span><p>Explore freely. Every transaction and metric is synthetic.</p><span class="sample-line"></span></div><div class="profile"><span class="avatar">AL</span><span><strong>Alex Lee</strong><small>Demo account</small></span></div></div>
+</aside>
+<main id="main">
+  <header class="topbar"><div class="crumb"><span>Workspace</span><span aria-hidden="true">/</span><strong>Analytics</strong></div><span class="live"><span></span> Sample data</span><button id="export" class="export" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg> Export CSV</button></header>
+  <section class="hero" id="overview"><div><div class="eyebrow"><span>◈</span> COMMERCE INTELLIGENCE</div><h1>Performance<br class="hide-desktop"> at a glance<span>.</span></h1><p>Track how your business is growing with clear, actionable metrics.</p></div><div class="date-control"><div class="date-caption"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 11h18"/></svg><span id="daterange">Sep 25 – Oct 24, 2026</span></div><div class="segmented" aria-label="Reporting period"><button type="button" data-days="7" aria-pressed="false">7 days</button><button type="button" data-days="30" aria-pressed="true">30 days</button><button type="button" data-days="90" aria-pressed="false">90 days</button></div></div></section>
+  <section class="metrics" aria-label="Key metrics">
+    <article class="metric"><div class="metric-head"><span>Total revenue</span><span class="metric-icon" aria-hidden="true">$</span></div><strong id="metric-revenue">$0</strong><div class="metric-foot"><span class="delta" id="delta-revenue"></span><span>vs prior period</span></div><svg class="spark" id="spark-revenue" viewBox="0 0 120 38" aria-hidden="true"></svg></article>
+    <article class="metric"><div class="metric-head"><span>Orders</span><span class="metric-icon" aria-hidden="true">▣</span></div><strong id="metric-orders">0</strong><div class="metric-foot"><span class="delta" id="delta-orders"></span><span>vs prior period</span></div><svg class="spark" id="spark-orders" viewBox="0 0 120 38" aria-hidden="true"></svg></article>
+    <article class="metric"><div class="metric-head"><span>Avg. order value</span><span class="metric-icon" aria-hidden="true">↗</span></div><strong id="metric-aov">$0</strong><div class="metric-foot"><span class="delta" id="delta-aov"></span><span>vs prior period</span></div><svg class="spark" id="spark-aov" viewBox="0 0 120 38" aria-hidden="true"></svg></article>
+    <article class="metric"><div class="metric-head"><span>Completion rate</span><span class="metric-icon" aria-hidden="true">◎</span></div><strong id="metric-completion">0%</strong><div class="metric-foot"><span class="delta" id="delta-completion"></span><span>vs prior period</span></div><svg class="spark" id="spark-completion" viewBox="0 0 120 38" aria-hidden="true"></svg></article>
+  </section>
+  <section class="visuals" aria-label="Charts">
+    <article class="card revenue" id="revenue"><div class="card-head"><div><h2 id="chart-heading">Revenue over time</h2><p>Compare this period with the previous period.</p></div><div class="chart-select"><label class="sr-only" for="chart-mode">Chart metric</label><select id="chart-mode"><option value="revenue">Revenue</option><option value="orders">Orders</option><option value="aov">Avg. order value</option></select></div></div><div class="chart-top"><strong id="chart-total">$0</strong><span id="chart-change" class="delta"></span></div><div class="chart-wrap"><svg id="main-chart" viewBox="0 0 620 260" role="group" aria-label="Interactive time series chart. Focus data points for details."></svg><output class="chart-tooltip" id="chart-tooltip" hidden></output></div><div class="legend"><span><i class="current-dot"></i> Current period</span><span><i class="previous-dot"></i> Previous period</span><span class="legend-note">Synthetic transaction history</span></div></article>
+    <article class="card channels" id="channels"><div class="card-head"><div><h2>Sales channels</h2><p>Completed revenue by source.</p></div><span class="metric-icon" aria-hidden="true">◒</span></div><div class="donut-wrap"><svg id="donut" viewBox="0 0 200 200" role="img" aria-label="Revenue breakdown by channel"></svg><div class="donut-center"><small>Total sales</small><strong id="channel-total">$0</strong></div></div><div id="channel-legend" class="channel-legend"></div></article>
+  </section>
+  <section id="orders" class="card orders"><div class="orders-head"><div><div class="eyebrow small"><span>◈</span> TRANSACTIONS</div><h2>Recent orders</h2><p>Search, sort and filter sample transactions.</p></div><div class="table-controls"><label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><span class="sr-only">Search orders</span><input id="search" type="search" placeholder="Search orders…"></label><label class="sr-only" for="status-filter">Order status</label><select id="status-filter"><option value="all">All statuses</option><option value="Completed">Completed</option><option value="Pending">Pending</option><option value="Refunded">Refunded</option></select></div></div>
+  <div class="table-scroll" tabindex="0" role="region" aria-label="Orders table, horizontally scrollable"><table><thead><tr><th scope="col"><button type="button" data-sort="id">Order <span aria-hidden="true">↕</span></button></th><th scope="col"><button type="button" data-sort="date">Date <span aria-hidden="true">↕</span></button></th><th scope="col"><button type="button" data-sort="customer">Customer <span aria-hidden="true">↕</span></button></th><th scope="col">Channel</th><th scope="col">Status</th><th scope="col" class="right"><button type="button" data-sort="amount">Amount <span aria-hidden="true">↕</span></button></th></tr></thead><tbody id="order-rows"></tbody></table></div>
+  <div class="table-footer"><span id="table-count" aria-live="polite"></span><div class="pagination"><button id="prev" type="button" aria-label="Previous page">←</button><span id="page-number">1 / 1</span><button id="next" type="button" aria-label="Next page">→</button></div></div>
+  </section>
+  <footer><span>ledger. &nbsp;© 2026 &nbsp;•&nbsp; Portfolio concept</span><span>Designed for clarity. <a href="../index.html">Back to portfolio ↗</a></span></footer>
+</main>
+</div>
+<div class="toast" id="toast" role="status" hidden></div>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Terra Forma is a fictional architectural property concept. Explore curated homes, filter listings and preview a viewing inquiry.">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Terra Forma | Remarkable homes, considered living</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body id="top">
+<a class="skip" href="#collection">Skip to properties</a>
+<header class="header">
+  <a href="#" class="brand" aria-label="Terra Forma home"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M4 36V12L24 3l20 9v24L24 45 4 36z M4 12l20 10 20-10M24 22v23M14 17v24M34 17v24" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span>TERRA<span class="brand-accent">FORMA</span><small>ARCHITECTURAL REAL ESTATE</small></span></a>
+  <nav aria-label="Main navigation"><a href="#collection">Collection</a><a href="#philosophy">Our approach</a><a href="#inquire">Inquire</a></nav>
+  <a href="#collection" class="head-link">Find your place <span aria-hidden="true">↗</span></a>
+</header>
+<main>
+<section class="hero" aria-labelledby="hero-heading">
+  <div class="hero-copy">
+    <p class="eyebrow"><span class="dot"></span>THE CONSIDERED COLLECTION <span class="hero-year">— 01</span></p>
+    <h1 id="hero-heading">Live somewhere <em>remarkable.</em></h1>
+    <p class="intro">An edited collection of homes where architecture, nature and everyday life meet beautifully.</p>
+    <a href="#collection" class="cta">Explore residences <span aria-hidden="true">↘</span></a>
+    <div class="hero-foot"><span>Curated design. Quiet luxury.</span><span>EST. CONCEPT / 2026</span></div>
+  </div>
+  <figure class="hero-visual">
+    <img src="courtyard.svg" alt="Architectural illustration of a glass pavilion against a mountain landscape, with a courtyard and a reflecting pool" width="1200" height="800" fetchpriority="high">
+    <div class="image-index"><span>01 / 04</span><span>THE COURTYARD HOUSE</span></div>
+    <figcaption><span>THE COURTYARD HOUSE</span><span>DESIGN STUDY · LAHORE</span></figcaption>
+  </figure>
+</section>
+<div class="ticker" aria-hidden="true"><span>ARCHITECTURE</span><b>✦</b><span>LANDSCAPE</span><b>✦</b><span>THE ART OF LIVING</span><b>✦</b><span>THOUGHTFUL SPACES</span></div>
+<section class="collection wrap" id="collection">
+ <div class="section-head"><div><p class="eyebrow"><span class="dot"></span>OUR PORTFOLIO / 02</p><h2>Space for <em>better living.</em></h2></div><p>Discover homes with a point of view. Filter our concept collection by property type and budget.</p></div>
+ <form class="filters" id="filters" aria-label="Filter properties">
+   <label>Property type<select id="type" name="type"><option value="all">All residence types</option><option value="Villa">Villas</option><option value="Apartment">Apartments</option><option value="Townhouse">Townhouses</option></select></label>
+   <label>Maximum price<select id="price" name="price"><option value="all">Any budget</option><option value="5">PKR 5 crore</option><option value="8">PKR 8 crore</option><option value="12">PKR 12 crore</option></select></label>
+   <button class="outline" id="reset" type="reset">Reset filters <span aria-hidden="true">↺</span></button>
+ </form>
+ <div class="result-line"><span id="results" role="status" aria-live="polite">4 concept residences</span><span>PRICES IN PKR / CRORE</span></div>
+ <div class="grid" id="properties">
+  <article class="card" data-type="Villa" data-price="12">
+   <button class="card-image" type="button" data-property="courtyard" aria-label="View The Courtyard House details"><img src="courtyard.svg" width="1200" height="800" loading="lazy" alt="Glass-walled pavilion with a minimalist landscaped courtyard"><span class="tag">01 / VILLA</span><span class="arrow" aria-hidden="true">↗</span></button>
+   <div class="card-info"><div><p class="location">LAHORE · DESIGN STUDY</p><h3>The Courtyard House</h3></div><p class="price">12<span> CR</span></p></div>
+   <p class="features"><span>4 Beds</span><span>5 Baths</span><span>5,200 sq ft</span></p>
+  </article>
+  <article class="card" data-type="Townhouse" data-price="7.8">
+   <button class="card-image" type="button" data-property="terrace" aria-label="View The Terraced Residence details"><img src="terrace.svg" width="1200" height="800" loading="lazy" alt="Stacked modern townhouse with deep balconies and stone cladding"><span class="tag">02 / TOWNHOUSE</span><span class="arrow" aria-hidden="true">↗</span></button>
+   <div class="card-info"><div><p class="location">ISLAMABAD · DESIGN STUDY</p><h3>The Terraced Residence</h3></div><p class="price">7.8<span> CR</span></p></div>
+   <p class="features"><span>3 Beds</span><span>4 Baths</span><span>3,400 sq ft</span></p>
+  </article>
+  <article class="card" data-type="Apartment" data-price="4.5">
+   <button class="card-image" type="button" data-property="atrium" aria-label="View Atrium House details"><img src="atrium.svg" width="1200" height="800" loading="lazy" alt="Two-storey glazed green-toned building beside trees and water"><span class="tag">03 / APARTMENT</span><span class="arrow" aria-hidden="true">↗</span></button>
+   <div class="card-info"><div><p class="location">KARACHI · DESIGN STUDY</p><h3>Atrium House</h3></div><p class="price">4.5<span> CR</span></p></div>
+   <p class="features"><span>2 Beds</span><span>2 Baths</span><span>1,950 sq ft</span></p>
+  </article>
+  <article class="card" data-type="Villa" data-price="9.2">
+   <button class="card-image" type="button" data-property="dunes" aria-label="View The Dune Pavilion details"><img src="dunes.svg" width="1200" height="800" loading="lazy" alt="Sculptural warm concrete villa looking over a tranquil landscape"><span class="tag">04 / VILLA</span><span class="arrow" aria-hidden="true">↗</span></button>
+   <div class="card-info"><div><p class="location">LAHORE · DESIGN STUDY</p><h3>The Dune Pavilion</h3></div><p class="price">9.2<span> CR</span></p></div>
+   <p class="features"><span>4 Beds</span><span>4 Baths</span><span>4,100 sq ft</span></p>
+  </article>
+ </div>
+ <p id="empty" class="empty" hidden>No residences match these filters. Try a different type or higher budget.</p>
+</section>
+<section class="philosophy" id="philosophy">
+  <div class="philosophy-image"><img src="atrium.svg" alt="A conceptual illustration of architecture integrated with trees and water" loading="lazy" width="1200" height="800"><span>FORM FOLLOWS FEELING.</span></div>
+  <div class="philosophy-copy"><p class="eyebrow"><span class="dot"></span>OUR APPROACH / 03</p><h2>Not just a house.<br><em>A way to live.</em></h2><p>Our design concept celebrates material honesty, thoughtful details and a generous relationship with the natural world.</p><div class="principles"><div><span>01</span> Spaces with intention</div><div><span>02</span> Natural connections</div><div><span>03</span> Beauty built to last</div></div></div>
+</section>
+<section class="inquire wrap" id="inquire"><div><p class="eyebrow"><span class="dot"></span>START A CONVERSATION / 04</p><h2>Find a home <em>that feels like you.</em></h2><p>Preview the viewing request experience. No information is sent or saved.</p></div>
+<form id="inquiry" class="inquiry" aria-describedby="demo-note">
+ <p id="demo-note" class="demo-note">Interactive demo only. No real viewing is booked.</p>
+ <label>Residence<select id="residence" required><option value="">Select a residence</option><option value="courtyard">The Courtyard House</option><option value="terrace">The Terraced Residence</option><option value="atrium">Atrium House</option><option value="dunes">The Dune Pavilion</option></select></label>
+ <label>Preferred viewing time<select id="viewing" required><option value="">Select a time</option><option value="Morning">Morning</option><option value="Afternoon">Afternoon</option><option value="Evening">Evening</option></select></label>
+ <button type="submit" class="cta">Preview viewing request <span aria-hidden="true">↗</span></button>
+ <p id="feedback" role="status" aria-live="polite" class="feedback"></p>
+</form>
+</section>
+</main>
+<footer><div class="footer-top"><span class="footer-brand">TERRA<span>FORMA</span></span><a href="#top">Back to top ↑</a></div><div class="footer-bottom"><span>FICTIONAL REAL ESTATE CONCEPT · PORTFOLIO DEMO</span><span>All properties, illustrations and prices are illustrative.</span></div></footer><div class="portfolio-return"><a href="../index.html">Return to Abdul Razzaq’s portfolio</a></div>
+<dialog id="property-dialog" aria-labelledby="dialog-title"><div class="dialog-head"><span>RESIDENCE DETAILS / DESIGN STUDY</span><button type="button" id="close-dialog" aria-label="Close details">×</button></div><img id="detail-image" src="courtyard.svg" alt="" width="1200" height="800"><div class="dialog-body"><p class="eyebrow" id="detail-location"></p><h2 id="dialog-title"></h2><p class="dialog-price" id="detail-price"></p><p id="detail-description"></p><div class="dialog-facts" id="detail-facts"></div><button type="button" id="view-request" class="cta">Preview a viewing <span aria-hidden="true">↗</span></button></div></dialog>
+</body>
+</html>

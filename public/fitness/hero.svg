@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 770" role="img" aria-label="Abstract athlete in motion">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#252629"/><stop offset="1" stop-color="#101214"/></linearGradient>
+ <linearGradient id="skin" x1=".1" y1="0" x2=".8" y2="1"><stop stop-color="#e2bc94"/><stop offset=".48" stop-color="#a86242"/><stop offset="1" stop-color="#593225"/></linearGradient>
+ <linearGradient id="cloth" x1="0" y1="0" x2=".85" y2="1"><stop stop-color="#343934"/><stop offset="1" stop-color="#0d0f0e"/></linearGradient>
+ <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#fff" stroke-opacity=".055"/></pattern>
+ <pattern id="grain" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="2" cy="3" r=".6" fill="#fff" opacity=".1"/><circle cx="5" cy="6" r=".55" fill="#000" opacity=".25"/></pattern>
+ <clipPath id="clip"><rect width="760" height="770"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+ <rect width="760" height="770" fill="url(#bg)"/>
+ <rect width="760" height="770" fill="url(#grid)"/>
+ <circle cx="430" cy="372" r="275" fill="#d8fc4a"/>
+ <circle cx="430" cy="372" r="298" fill="none" stroke="#d8fc4a" stroke-opacity=".45"/>
+ <circle cx="430" cy="372" r="314" fill="none" stroke="#d8fc4a" stroke-opacity=".22" stroke-dasharray="5 15"/>
+ <path d="M-100 710L775 28M-100 748L815 24M-100 783L850 24" stroke="#d8fc4a" stroke-width="1" opacity=".20"/>
+ <path d="M94 638H685" stroke="#b2b3a9" stroke-opacity=".45" stroke-dasharray="7 13"/>
+ <ellipse cx="433" cy="675" rx="257" ry="26" fill="#0a0c09" opacity=".7"/>
+ <!-- back leg: a crouched runner's trailing stance -->
+ <path d="M409 398C445 402 481 419 504 450L610 518C638 539 644 564 625 584L558 636 521 609 571 558 467 524 385 476Z" fill="url(#cloth)" stroke="#121513" stroke-width="3"/>
+ <path d="M562 622L536 650C520 667 509 669 481 667L458 660 460 649 516 624 531 605Z" fill="#c8cac2" stroke="#101310" stroke-width="4"/>
+ <path d="M462 660L506 662 536 642" stroke="#768271" stroke-width="4" fill="none"/>
+ <!-- forward leg, leading knee -->
+ <path d="M355 403C320 418 279 444 254 475C220 508 228 540 266 554L403 578 367 645 411 660 465 572C475 550 463 531 440 525L343 490 407 463Z" fill="url(#cloth)" stroke="#101310" stroke-width="4"/>
+ <path d="M258 486C287 476 314 471 343 490" fill="none" stroke="#404840" stroke-width="7"/>
+ <path d="M387 620L424 637 429 681 372 685 313 679 312 663 368 653Z" fill="#d9dbd3" stroke="#101310" stroke-width="4"/>
+ <path d="M313 679H425M356 655L381 668M367 649L393 664" stroke="#737b71" stroke-width="3"/>
+ <!-- rear bent arm -->
+ <path d="M438 253C465 246 483 257 496 281L520 331 582 301 603 326 525 377C505 389 481 383 469 360L427 293Z" fill="url(#skin)" stroke="#7f4634" stroke-width="3"/>
+ <path d="M580 303L600 283 630 284 642 298 612 306 603 327Z" fill="url(#skin)" stroke="#7f4634" stroke-width="3"/>
+ <path d="M599 290L625 292M608 299L635 299" stroke="#93563a" stroke-width="2"/>
+ <!-- upper body -->
+ <path d="M359 239C389 220 428 222 453 244C480 270 474 319 449 361L409 450 338 471 300 425 322 344C334 304 323 267 359 239Z" fill="#303833" stroke="#121613" stroke-width="4"/>
+ <path d="M369 245C361 278 366 308 395 329M456 260C444 302 430 319 395 329L361 426" fill="none" stroke="#69756a" stroke-width="6"/>
+ <path d="M329 402C356 414 382 415 424 404L408 449C381 462 355 466 338 466L306 431Z" fill="#1b241c"/>
+ <path d="M372 248L399 242 406 259 385 273Z" fill="#d8fc4a"/>
+ <!-- neck and head -->
+ <path d="M381 210L374 247 399 269 427 244 426 207Z" fill="url(#skin)" stroke="#764432" stroke-width="3"/>
+ <path d="M370 149C389 119 428 117 455 140C470 153 476 176 468 199L450 229 422 239 391 222 371 204 363 178Z" fill="url(#skin)" stroke="#75432e" stroke-width="3"/>
+ <path d="M363 179C345 147 361 118 384 106 411 92 445 98 468 122 481 136 484 151 475 169L461 164 453 145 435 164 407 152 383 168 377 187Z" fill="#1b201b"/>
+ <path d="M412 184L426 181 431 186M444 174L455 170M445 187L451 203 440 206M424 217L445 214" stroke="#57392d" stroke-linecap="round" stroke-width="3" fill="none"/>
+ <ellipse cx="379" cy="191" rx="9" ry="13" fill="#985e43"/>
+ <path d="M379 185L383 192 379 197" fill="none" stroke="#664432" stroke-width="2"/>
+ <!-- leading arm -->
+ <path d="M358 264C339 246 315 253 298 273L244 345 164 312 151 340 245 397C263 407 281 398 292 382L370 299Z" fill="url(#skin)" stroke="#75432d" stroke-width="3"/>
+ <path d="M164 312L146 300 116 301 106 316 128 326 151 340Z" fill="url(#skin)" stroke="#75432d" stroke-width="3"/>
+ <path d="M114 313L137 316M122 306L143 307" stroke="#875039" stroke-width="2" fill="none"/>
+ <path d="M302 273C313 289 329 298 345 301" stroke="#cf906b" stroke-width="4" opacity=".5" fill="none"/>
+ <path d="M327 323L299 363" stroke="#c6855d" stroke-width="4" fill="none"/>
+ <rect width="760" height="770" fill="url(#grain)" opacity=".5"/>
+ <g fill="#d8fc4a" font-family="monospace" font-size="13" letter-spacing="2"><text x="25" y="42">FIG. 01</text><text x="25" y="62">FORM / FORCE</text><text x="580" y="731">MOVEMENT STUDY</text></g>
+ <g stroke="#d8fc4a" stroke-width="2" fill="none" opacity=".8"><path d="M26 85V70H42M718 70H735V85M26 688V705H42M718 705H735V688"/></g>
+</g></svg>
